@@ -55,9 +55,9 @@ Atualmente também estou expandindo meus conhecimentos em desenvolvimento Front-
 
 ## 📊 Estatísticas do GitHub
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=gabrielbindas77&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=gabrielbindasdev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
 
-![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielbindas77&layout=compact&theme=tokyonight)
+![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielbindasdev&layout=compact&theme=tokyonight)
 
 ---
 
