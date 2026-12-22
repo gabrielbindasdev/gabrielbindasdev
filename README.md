@@ -1,4 +1,4 @@
-# 👨‍💻 Gabriel Bindas
+# 👨‍💻 Gabriel Da Silva Bindas
 
 ### Desenvolvedor Back-End Java | Técnico em Análise e Desenvolvimento de Sistemas | Graduando em Engenharia de Software
 
