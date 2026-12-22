@@ -18,13 +18,15 @@ Atualmente também estou expandindo meus conhecimentos em desenvolvimento Front-
 
 ## 💻 Conhecimentos
 
-- ☕ **Java:** Programação Orientada a Objetos, Collections, Streams e tratamento de exceções.
-- 🍃 **Spring Boot:** Desenvolvimento de APIs REST, DTOs, JPA, Hibernate e validações.
-- 🗄️ **MySQL: e PostgreSQL ** Modelagem de dados, relacionamentos e consultas SQL.
-- 🐰 **RabbitMQ:** Mensageria, filas, Dead Letter Queue (DLQ), ACK e processamento de mensagens.
-- ⚛️ **React:** Conhecimentos iniciais em componentes, Props, Hooks, React Router e integração com APIs usando Axios.
-- 🌐 **HTML, CSS e JavaScript:** Fundamentos do desenvolvimento Front-End.
-- 🔧 **Git e GitHub:** Versionamento e organização de projetos.
+## 💻 Conhecimentos técnicos
+
+- ☕ **Java:** Programação Orientada a Objetos (POO), Collections, Streams, tratamento de exceções e fundamentos da linguagem.
+- 🍃 **Spring Boot:** Desenvolvimento de APIs REST, arquitetura em camadas, DTOs, Spring Data JPA, Hibernate e validação de dados.
+- 🗄️ **MySQL e PostgreSQL:** Modelagem de banco de dados, relacionamentos entre tabelas, consultas SQL e operações de persistência.
+- 🐰 **RabbitMQ:** Comunicação assíncrona, gerenciamento de filas, Producer e Consumer, ACK/NACK, Retry e Dead Letter Queue (DLQ).
+- ⚛️ **React:** Desenvolvimento de interfaces com componentes, Props, Hooks, gerenciamento de estados, React Router e integração com APIs utilizando Axios.
+- 🌐 **HTML, CSS e JavaScript:** Estruturação de páginas, estilização de interfaces e fundamentos da programação Front-End.
+- 🔧 **Git e GitHub:** Controle de versão, gerenciamento de repositórios e organização de projetos.
 
 
 ## 📊 Estatísticas do GitHub
