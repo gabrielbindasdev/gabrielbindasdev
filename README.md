@@ -4,9 +4,11 @@
 
 Olá! Seja bem-vindo ao meu GitHub! 👋
 
-Sou desenvolvedor em constante evolução, com foco no desenvolvimento Back-End utilizando Java e Spring Boot. Tenho interesse em criar aplicações organizadas, APIs REST e sistemas que resolvam problemas reais.
+Sou profissional da área de tecnologia, formado em Técnico em Análise e Desenvolvimento de Sistemas, sempre em busca de aprendizado e evolução. Tenho interesse no desenvolvimento de software, na criação de soluções eficientes e na aplicação de boas práticas de programação.
 
-Atualmente também estou expandindo meus conhecimentos em desenvolvimento Front-End com React.
+Busco aprimorar minhas habilidades, explorar novas tecnologias e desenvolver projetos que contribuam para minha evolução profissional.
+
+Atualmente, estou ampliando minha atuação no desenvolvimento Full Stack, utilizando React no Front-End e Java com Spring Boot no Back-End, desenvolvendo aplicações completas e integrando interfaces com APIs REST.
 
 ---
 
@@ -45,7 +47,7 @@ Atualmente também estou expandindo meus conhecimentos em desenvolvimento Front-
 
 ## 🎯 Objetivo profissional
 
-Continuar evoluindo como desenvolvedor, aprofundando meus conhecimentos em Java, Spring Boot e desenvolvimento de aplicações completas, buscando oportunidades para colocar meus conhecimentos em prática e crescer profissionalmente.
+Continuar evoluindo como desenvolvedor, aprofundando meus conhecimentos em desenvolvimento de aplicações completas, buscando oportunidades para colocar meus conhecimentos em prática e crescer profissionalmente.
 
 ---
 
