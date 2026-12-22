@@ -53,5 +53,5 @@ Continuar evoluindo como desenvolvedor, aprofundando meus conhecimentos em desen
 
 ## 📫 Contato
 
-- GitHub: [@gabrielbindas77](https://github.com/gabrielbindas77)
+- Linkedin: [@gabrieldasilvabindas](www.linkedin.com/in/gabriel-da-silva-bindas-38b184458)
 
