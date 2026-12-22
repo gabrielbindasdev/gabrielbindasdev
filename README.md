@@ -16,8 +16,6 @@ Atualmente também estou expandindo meus conhecimentos em desenvolvimento Front-
 
 ---
 
-## 💻 Conhecimentos
-
 ## 💻 Conhecimentos técnicos
 
 - ☕ **Java:** Programação Orientada a Objetos (POO), Collections, Streams, tratamento de exceções e fundamentos da linguagem.
