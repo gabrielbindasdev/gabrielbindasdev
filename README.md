@@ -1,6 +1,6 @@
 # 👨‍💻 Gabriel Bindas
 
-### Desenvolvedor Back-End Java | Estudante de Desenvolvimento de Software
+### Desenvolvedor Back-End Java | Técnico em Análise e Desenvolvimento de Sistemas | Graduando em Engenharia de Software
 
 Olá! Seja bem-vindo ao meu GitHub! 👋
 
@@ -12,7 +12,7 @@ Atualmente também estou expandindo meus conhecimentos em desenvolvimento Front-
 
 ## 🚀 Tecnologias e ferramentas
 
-![Java, Spring, HTML, CSS, JavaScript, React, MySQL, RabbitMQ, Git, GitHub e Docker](https://skillicons.dev/icons?i=java,spring,html,css,js,react,mysql,rabbitmq,git,github,docker)
+![Java, Spring, HTML, CSS, JavaScript, React, MySQL, RabbitMQ, Git, GitHub, Docker e PostgreSQL ](https://skillicons.dev/icons?i=java,spring,html,css,js,react,mysql,rabbitmq,git,github,docker,postgresql)
 
 ---
 
@@ -20,38 +20,12 @@ Atualmente também estou expandindo meus conhecimentos em desenvolvimento Front-
 
 - ☕ **Java:** Programação Orientada a Objetos, Collections, Streams e tratamento de exceções.
 - 🍃 **Spring Boot:** Desenvolvimento de APIs REST, DTOs, JPA, Hibernate e validações.
-- 🗄️ **MySQL:** Modelagem de dados, relacionamentos e consultas SQL.
+- 🗄️ **MySQL: e PostgreSQL ** Modelagem de dados, relacionamentos e consultas SQL.
 - 🐰 **RabbitMQ:** Mensageria, filas, Dead Letter Queue (DLQ), ACK e processamento de mensagens.
 - ⚛️ **React:** Conhecimentos iniciais em componentes, Props, Hooks, React Router e integração com APIs usando Axios.
 - 🌐 **HTML, CSS e JavaScript:** Fundamentos do desenvolvimento Front-End.
 - 🔧 **Git e GitHub:** Versionamento e organização de projetos.
 
----
-
-## 📂 Projetos em destaque
-
-### 📚 CRUD de Livros
-
-- API REST desenvolvida com Java e Spring Boot.
-- Front-End utilizando React.
-- Integração entre Front-End e Back-End com Axios.
-- Operações de cadastro, consulta, atualização e exclusão.
-
-### 👨‍💼 Sistema de Funcionários e Setores
-
-- Java e Spring Boot.
-- Relacionamento entre entidades com JPA.
-- DTOs, validações e tratamento personalizado de erros.
-- Relatórios e operações CRUD.
-
-### 💸 Projeto PIX com RabbitMQ
-
-- Arquitetura com Producer e Consumer.
-- Comunicação assíncrona com RabbitMQ.
-- Persistência de dados com MySQL.
-- Retry, DLQ e controle de duplicidade de transações.
-
----
 
 ## 📊 Estatísticas do GitHub
 
@@ -79,6 +53,3 @@ Continuar evoluindo como desenvolvedor, aprofundando meus conhecimentos em Java,
 
 - GitHub: [@gabrielbindas77](https://github.com/gabrielbindas77)
 
----
-
-### 🚀 Sempre aprendendo, praticando e evoluindo!
