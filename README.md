@@ -29,14 +29,6 @@ Atualmente, estou ampliando minha atuação no desenvolvimento Full Stack, utili
 - 🔧 **Git e GitHub:** Controle de versão, gerenciamento de repositórios e organização de projetos.
 
 
-## 📊 Estatísticas do GitHub
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=gabrielbindasdev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
-
-![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielbindasdev&layout=compact&theme=tokyonight)
-
----
-
 ## 🎓 Formação e conquistas
 
 - Técnico em Análise e Desenvolvimento de Sistemas, integrado ao Ensino Médio.
